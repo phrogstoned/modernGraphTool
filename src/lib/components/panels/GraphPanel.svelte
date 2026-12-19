@@ -18,7 +18,7 @@
 		</Accordion>
 	{/if}
 	<!-- Target selector -->
-	<div class="border-b border-line bg-base-200 p-1">
+	<div class="border-b border-line bg-base-200 px-1.5 py-1">
 		<TargetSelector />
 	</div>
 	<!-- Selection list: takes remaining space, scrollable -->

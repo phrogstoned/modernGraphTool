@@ -106,11 +106,11 @@
 	// Default: panel on the left (matches the legacy CrinGraph / vanilla modernGraphTool layout).
 	// Operator must explicitly set INTERFACE.PANEL_POSITION = 'right' to flip it.
 	const panelOnLeft = getConfigValue('INTERFACE.PANEL_POSITION') !== 'right';
-	// When panel is on the left, it gets the 340px min and the graph takes the flexible 65%.
+	// When panel is on the left, it gets the 340px min and the graph takes the flexible 70% (graph-first, closer to pw.squig.link/mgt).
 	let gridCols = $state(
 		panelOnLeft
-			? 'minmax(340px, 1fr) 5px minmax(400px, 65%)'
-			: 'minmax(400px, 65%) 5px minmax(340px, 1fr)'
+			? 'minmax(340px, 1fr) 5px minmax(400px, 70%)'
+			: 'minmax(400px, 70%) 5px minmax(340px, 1fr)'
 	);
 
 	// The "updated to vX" toast waits its turn: it sits outside a modal dialog, which makes
